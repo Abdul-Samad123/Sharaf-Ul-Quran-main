@@ -1,0 +1,4 @@
+---
+description: Apply this rule to all code or logic related prompts alwaysApply: false
+---
+Write code that is concise yet clear. Avoid unnecessary complexity, repetition, and clutter. Use meaningful names, simple structures, and logical flow. Each part should have a clear purpose, minimal nesting, and no redundant code. Delete dead code, unused variables, and commented-out blocks. Prioritize readability and maintainability over brevity.
